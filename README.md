@@ -6,7 +6,7 @@ Machine learning on NASA's Small-Body Database (958,524 asteroids) to answer thr
 2. How big is it?
 3. Which orbit group does it belong to?
 
-**Live app:** _link will be added after deployment_
+**Live app:** https://planetary-defense-analytics-dpzmunttpvideriytweo9c.streamlit.app/
 
 ## Results
 
